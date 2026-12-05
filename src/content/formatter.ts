@@ -25,15 +25,16 @@ export interface ZennFrontmatter {
  */
 function buildFreelanceCta(platform: string, slug: string): string {
   const utm = `?utm_source=${encodeURIComponent(platform)}&utm_medium=article&utm_campaign=${encodeURIComponent(slug)}`;
-  const url = `https://radineer.asia/freelance/register${utm}`;
+  // 2026-12-05 本人「ok」: 出口を登録フォームから案件面談の練習ページへ（既存記事は書き換えない）
+  const url = `https://radineer.asia/freelance/tools/mendan${utm}`;
   return `
 
 ---
 
 この記事は、フリーランス向け案件サイト「FreelanceDB」（合同会社Radineer）の運営者が書きました。
-コンサル・PMO領域の非公開案件を扱っており、希望条件を登録いただいた方に個別にご連絡しています。
+案件票とスキルシートを貼ると、その案件の面談で聞かれそうな質問が5問出て、答えるたびに足りない点が返ります（無料・登録不要・1日3回まで）。
 
-[希望条件を登録する](${url})
+[案件面談で聞かれることを練習する](${url})
 
 `;
 }
