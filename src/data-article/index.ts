@@ -249,7 +249,7 @@ function assemble(cut: CutResult, p: Prose, figs: Figures, t: Target, next?: str
     B(p.howTo),
     usage(cut).length ? `\n**自分の条件に当てはめる目安**\n\n${usage(cut).map((u, i) => `${i + 1}. ${B(u)}`).join("\n")}` : "",
     // 2026-11-03 GA4 9/18〜11/3 で Qiita・Zenn 由来の訪問0。手本（レバテック等）は相場の直下に登録の案内を置く。数字とかぎかっこは入れない（出典ゲート）
-    `\n## 自分のスキルで確かめる\n\nスキルと働き方を選ぶと、掲載中の案件の単価の上限の目安が出るページを用意しています。登録なしで使えます。\n\n- [スキル別 単価の目安を見る](${ctaUrl(t, "calculator")})\n- 希望の単価や働き方を送ると、合う案件を担当者が探してお送りします（無料）: [案件の相談をする](${ctaUrl(t, "register")})`,
+    `\n## 自分の単価でカードを作る\n\n単価の目安のページで、スキルと今の月額単価を入れると、その額以上を上限に書いた募集が同じスキルの案件の何割かを、今年の単価カードにできます。画像で保存して共有できます。登録なしで使え、入れた単価は保存されません。\n\n- [自分の単価でカードを作る](${ctaUrl(t, "calculator")})\n- 希望の単価や働き方を送ると、担当の江藤から面談の日程をご連絡し、合う案件をご紹介します（無料）: [案件の相談をする](${ctaUrl(t, "register")})`,
     "\n## この集計で言えないこと\n",
     callout(t, "warn", cut.limits),
     // 2026-10-30 採点で「続きものの仕組みが見えない」（K5）。次の切り口を予告する（題名でなく主題。題名の件数は今日の facts に無い。かぎかっこで囲むと出典ゲートが引用と見て止める）
@@ -259,7 +259,7 @@ function assemble(cut: CutResult, p: Prose, figs: Figures, t: Target, next?: str
 
 // 2026-11-18 RB-5468: CTA の URL は本文と出典の一覧で同じ文字列を使う（出典ゲートは URL の完全一致で照合する）
 const ctaUrl = (t: Target, page: "calculator" | "register") =>
-  `https://radineer.asia/freelance/${page}?utm_source=${t}&utm_medium=article&utm_campaign=data-cta`;
+  `https://radineer.asia/freelance/${page}?utm_source=${t}&utm_medium=article&utm_campaign=data-cta${page === "calculator" ? "#card" : ""}`;
 
 /** 図を Zenn のリポジトリ（公開）に置き、Qiita・Zenn から読める URL を返す */
 async function pushFigures(pngs: string[]): Promise<void> {

@@ -235,7 +235,41 @@ const rateBands: Builder = (s) => {
   };
 };
 
+
+// 2026-12-11 越境TTP: X の他ジャンルで伸びている「Tier表」（ttp_sns.md 型J）を単価の中央値で作る。閾値は固定（facts に入れる）
+const TIERS: { name: string; min: number }[] = [
+  { name: "S", min: 1000000 },
+  { name: "A", min: 850000 },
+  { name: "B", min: 750000 },
+  { name: "C", min: 0 },
+];
+const skillTier: Builder = (s) => {
+  const f = new Fmt();
+  const rows = s.bySkill.filter((r) => r.rates.median !== null && r.rates.n >= 10).slice(0, 30);
+  if (rows.length < 8) return null;
+  const tierOf = (m: number) => TIERS.find((t) => m >= t.min)!.name;
+  const sorted = [...rows].sort((a, b) => (b.rates.median! - a.rates.median!) || b.count - a.count);
+  const line = (t: string) => sorted.filter((r) => tierOf(r.rates.median!) === t).map((r) => r.skill).join("、") || "なし";
+  const notes = common(s, f);
+  const th = [f.man(1000000), f.man(850000), f.man(750000)];
+  return {
+    id: "skill-tier",
+    method: ["スキルごとに中央値を出す", "中央値の高さでSからCに分ける"],
+    title: `フリーランスエンジニアの単価Tier表。スキル別の中央値でSからCに分けた（${s.total}件・${jpDate(s.asOf)}時点）`,
+    subject: `スキルごとの単価の上限の中央値で分けた Tier 表。S=${th[0]}以上 ${line("S")}／A=${th[1]}以上 ${line("A")}／B=${th[2]}以上 ${line("B")}／C=それ未満 ${line("C")}`,
+    teaser: "スキル別の単価Tier表",
+    keywords: ["フリーランス", "単価", "エンジニア", "Tier表", "SES"],
+    tableHeading: "スキル別 単価Tier表（中央値の高い順）",
+    table: { head: ["Tier", "スキル", "件数", "中央値", "真ん中の半分"], rows: sorted.map((r) => [tierOf(r.rates.median!), r.skill, f.n(r.count), f.man(r.rates.median), f.range(r.rates)]) },
+    chart: { kind: "range", title: "スキル別 単価Tier表（月額）", subtitle: "中央値の高い順 / 点=中央値 / 線=真ん中の半分", rows: sorted.slice(0, 15).map((r) => ({ label: `${tierOf(r.rates.median!)} ${r.skill}`, note: `${r.count}件`, median: r.rates.median!, lo: r.rates.p25!, hi: r.rates.p75! })) },
+    notes: [...notes, `Tier は中央値で分けた。S=${th[0]}以上、A=${th[1]}以上、B=${th[2]}以上、C=それ未満`, `単価の上限がわかる案件が${f.fixed("10件")}以上のスキルだけを載せる`],
+    limits: LIMITS_BASE,
+    facts: [...f.facts],
+  };
+};
+
 export const CUTS: { id: string; build: Builder }[] = [
+  { id: "skill-tier", build: skillTier },
   { id: "skill-rates", build: skillRates },
   { id: "remote-gap", build: remoteGap },
   { id: "station", build: station },
