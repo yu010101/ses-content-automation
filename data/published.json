@@ -3572,6 +3572,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261130-840"
         }
       ]
+    },
+    {
+      "title": "フリーランスエンジニアの単価Tier表。スキル別の中央値でSからCに分けた（870件・2026年12月13日時点）",
+      "date": "2026-12-12T23:01:35.824Z",
+      "articleId": "243b3d3fe17c37f2f7d6",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/naab1f2ce5e8f"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/243b3d3fe17c37f2f7d6"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20261212-tiersc87020261213"
+        }
+      ]
     }
   ]
 }

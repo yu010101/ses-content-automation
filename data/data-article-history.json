@@ -7,7 +7,8 @@
     "remote-share": "2026-11-25",
     "skill-pairs": "2026-11-26",
     "rate-bands": "2026-11-27",
-    "skill-count": "2026-11-29"
+    "skill-count": "2026-11-29",
+    "skill-tier": "2026-12-13"
   },
   "runs": [
     {
@@ -455,7 +456,18 @@
         "https://qiita.com/sescore/items/1ddafe3d4099da596f90",
         "https://zenn.dev/ailmarketing/articles/20261130-840"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "cut": "skill-tier",
+      "title": "フリーランスエンジニアの単価Tier表。スキル別の中央値でSからCに分けた（870件・2026年12月13日時点）",
+      "dryRun": false,
+      "urls": [
+        "https://note.com/sescore/n/naab1f2ce5e8f",
+        "https://qiita.com/sescore/items/243b3d3fe17c37f2f7d6",
+        "https://zenn.dev/ailmarketing/articles/20261212-tiersc87020261213"
+      ]
     }
   ],
-  "zennNudgedAt": "2026-11-27T03:00:24.774Z"
+  "zennNudgedAt": "2026-12-13T18:30:06.409Z"
 }
