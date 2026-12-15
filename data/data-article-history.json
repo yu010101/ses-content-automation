@@ -3,7 +3,7 @@
     "skill-rates": "2026-11-30",
     "remote-gap": "2026-12-01",
     "station": "2026-12-14",
-    "role": "2026-11-24",
+    "role": "2026-12-15",
     "remote-share": "2026-11-25",
     "skill-pairs": "2026-11-26",
     "rate-bands": "2026-11-27",
@@ -478,7 +478,18 @@
         "https://qiita.com/sescore/items/161abed1747648b407f5",
         "https://zenn.dev/ailmarketing/articles/20261213-870"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "cut": "role",
+      "title": "PM・PMO・リーダーの案件は単価の上限が高いのか。題名の役割名で877件を分けた",
+      "dryRun": false,
+      "urls": [
+        "https://note.com/sescore/n/n95458d5ae680",
+        "https://qiita.com/sescore/items/9dd0552b10f6589fd1ef",
+        "https://zenn.dev/ailmarketing/articles/20261214-pmpmo877"
+      ]
     }
   ],
-  "zennNudgedAt": "2026-12-14T17:30:06.960Z"
+  "zennNudgedAt": "2026-12-15T18:00:09.402Z"
 }
