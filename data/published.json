@@ -3638,6 +3638,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261214-pmpmo877"
         }
       ]
+    },
+    {
+      "title": "リモートで探しやすいスキルはどれか。掲載中882件の働き方をスキル別に数えた",
+      "date": "2026-12-15T23:03:01.632Z",
+      "articleId": "cf10b5d73abc41abf1b9",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/nfae5d7a0673e"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/cf10b5d73abc41abf1b9"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20261215-882"
+        }
+      ]
     }
   ]
 }

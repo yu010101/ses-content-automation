@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" font-family='"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif'>
+<rect width="1200" height="920" fill="#ffffff"/>
+<line x1="24" y1="20" x2="1176" y2="20" stroke="#111111" stroke-width="4"/>
+<text x="24" y="70" font-size="34" fill="#111111" text-anchor="start" font-weight="700">スキル別 働き方の内訳</text>
+<text x="24" y="108" font-size="18" fill="#666666" text-anchor="start" font-weight="400">濃い赤=フルリモート / 薄い赤=一部リモート / 灰=出社</text>
+<text x="280" y="179" font-size="20" fill="#111111" text-anchor="end" font-weight="600">AI</text><text x="24" y="179" font-size="16" fill="#666666" text-anchor="start" font-weight="400">35件</text>
+<rect x="300" y="159" width="178.28571428571428" height="26" fill="#c8102e"/>
+<rect x="478.2857142857143" y="159" width="512.5714285714286" height="26" fill="#f2a3ae"/>
+<rect x="990.8571428571429" y="159" width="89.14285714285714" height="26" fill="#bdbdbd"/>
+<text x="1096" y="179" font-size="18" fill="#111111" text-anchor="start" font-weight="600">89%</text>
+<text x="280" y="223" font-size="20" fill="#111111" text-anchor="end" font-weight="600">PM</text><text x="24" y="223" font-size="16" fill="#666666" text-anchor="start" font-weight="400">65件</text>
+<rect x="300" y="203" width="180" height="26" fill="#c8102e"/>
+<rect x="480" y="203" width="492" height="26" fill="#f2a3ae"/>
+<rect x="972" y="203" width="108" height="26" fill="#bdbdbd"/>
+<text x="1096" y="223" font-size="18" fill="#111111" text-anchor="start" font-weight="600">86%</text>
+<text x="280" y="267" font-size="20" fill="#111111" text-anchor="end" font-weight="600">React</text><text x="24" y="267" font-size="16" fill="#666666" text-anchor="start" font-weight="400">91件</text>
+<rect x="300" y="247" width="265.7142857142857" height="26" fill="#c8102e"/>
+<rect x="565.7142857142858" y="247" width="385.7142857142857" height="26" fill="#f2a3ae"/>
+<rect x="951.4285714285716" y="247" width="128.57142857142856" height="26" fill="#bdbdbd"/>
+<text x="1096" y="267" font-size="18" fill="#111111" text-anchor="start" font-weight="600">84%</text>
+<text x="280" y="311" font-size="20" fill="#111111" text-anchor="end" font-weight="600">TypeScript</text><text x="24" y="311" font-size="16" fill="#666666" text-anchor="start" font-weight="400">106件</text>
+<rect x="300" y="291" width="242.83018867924528" height="26" fill="#c8102e"/>
+<rect x="542.8301886792453" y="291" width="390" height="26" fill="#f2a3ae"/>
+<rect x="932.8301886792453" y="291" width="147.16981132075472" height="26" fill="#bdbdbd"/>
+<text x="1096" y="311" font-size="18" fill="#111111" text-anchor="start" font-weight="600">81%</text>
+<text x="280" y="355" font-size="20" fill="#111111" text-anchor="end" font-weight="600">上流SE</text><text x="24" y="355" font-size="16" fill="#666666" text-anchor="start" font-weight="400">37件</text>
+<rect x="300" y="335" width="147.56756756756758" height="26" fill="#c8102e"/>
+<rect x="447.5675675675676" y="335" width="463.7837837837838" height="26" fill="#f2a3ae"/>
+<rect x="911.3513513513515" y="335" width="168.64864864864865" height="26" fill="#bdbdbd"/>
+<text x="1096" y="355" font-size="18" fill="#111111" text-anchor="start" font-weight="600">78%</text>
+<text x="280" y="399" font-size="20" fill="#111111" text-anchor="end" font-weight="600">GCP</text><text x="24" y="399" font-size="16" fill="#666666" text-anchor="start" font-weight="400">31件</text>
+<rect x="300" y="379" width="201.29032258064515" height="26" fill="#c8102e"/>
+<rect x="501.2903225806451" y="379" width="402.5806451612903" height="26" fill="#f2a3ae"/>
+<rect x="903.8709677419354" y="379" width="176.1290322580645" height="26" fill="#bdbdbd"/>
+<text x="1096" y="399" font-size="18" fill="#111111" text-anchor="start" font-weight="600">77%</text>
+<text x="280" y="443" font-size="20" fill="#111111" text-anchor="end" font-weight="600">サーバー設計構築</text><text x="24" y="443" font-size="16" fill="#666666" text-anchor="start" font-weight="400">26件</text>
+<rect x="300" y="423" width="300" height="26" fill="#c8102e"/>
+<rect x="600" y="423" width="300" height="26" fill="#f2a3ae"/>
+<rect x="900" y="423" width="180" height="26" fill="#bdbdbd"/>
+<text x="1096" y="443" font-size="18" fill="#111111" text-anchor="start" font-weight="600">77%</text>
+<text x="280" y="487" font-size="20" fill="#111111" text-anchor="end" font-weight="600">Python</text><text x="24" y="487" font-size="16" fill="#666666" text-anchor="start" font-weight="400">83件</text>
+<rect x="300" y="467" width="169.1566265060241" height="26" fill="#c8102e"/>
+<rect x="469.1566265060241" y="467" width="413.4939759036145" height="26" fill="#f2a3ae"/>
+<rect x="882.6506024096386" y="467" width="197.34939759036143" height="26" fill="#bdbdbd"/>
+<text x="1096" y="487" font-size="18" fill="#111111" text-anchor="start" font-weight="600">75%</text>
+<text x="280" y="531" font-size="20" fill="#111111" text-anchor="end" font-weight="600">Go</text><text x="24" y="531" font-size="16" fill="#666666" text-anchor="start" font-weight="400">42件</text>
+<rect x="300" y="511" width="167.14285714285714" height="26" fill="#c8102e"/>
+<rect x="467.1428571428571" y="511" width="408.5714285714286" height="26" fill="#f2a3ae"/>
+<rect x="875.7142857142858" y="511" width="204.2857142857143" height="26" fill="#bdbdbd"/>
+<text x="1096" y="531" font-size="18" fill="#111111" text-anchor="start" font-weight="600">74%</text>
+<text x="280" y="575" font-size="20" fill="#111111" text-anchor="end" font-weight="600">Vue</text><text x="24" y="575" font-size="16" fill="#666666" text-anchor="start" font-weight="400">49件</text>
+<rect x="300" y="555" width="127.3469387755102" height="26" fill="#c8102e"/>
+<rect x="427.3469387755102" y="555" width="429.79591836734687" height="26" fill="#f2a3ae"/>
+<rect x="857.1428571428571" y="555" width="222.85714285714283" height="26" fill="#bdbdbd"/>
+<text x="1096" y="575" font-size="18" fill="#111111" text-anchor="start" font-weight="600">71%</text>
+<text x="280" y="619" font-size="20" fill="#111111" text-anchor="end" font-weight="600">Ruby</text><text x="24" y="619" font-size="16" fill="#666666" text-anchor="start" font-weight="400">80件</text>
+<rect x="300" y="599" width="214.50000000000003" height="26" fill="#c8102e"/>
+<rect x="514.5" y="599" width="341.25" height="26" fill="#f2a3ae"/>
+<rect x="855.75" y="599" width="224.24999999999997" height="26" fill="#bdbdbd"/>
+<text x="1096" y="619" font-size="18" fill="#111111" text-anchor="start" font-weight="600">71%</text>
+<text x="280" y="663" font-size="20" fill="#111111" text-anchor="end" font-weight="600">Kotlin</text><text x="24" y="663" font-size="16" fill="#666666" text-anchor="start" font-weight="400">31件</text>
+<rect x="300" y="643" width="201.29032258064515" height="26" fill="#c8102e"/>
+<rect x="501.2903225806451" y="643" width="352.258064516129" height="26" fill="#f2a3ae"/>
+<rect x="853.5483870967741" y="643" width="226.45161290322582" height="26" fill="#bdbdbd"/>
+<text x="1096" y="663" font-size="18" fill="#111111" text-anchor="start" font-weight="600">71%</text>
+<text x="280" y="707" font-size="20" fill="#111111" text-anchor="end" font-weight="600">AWS</text><text x="24" y="707" font-size="16" fill="#666666" text-anchor="start" font-weight="400">104件</text>
+<rect x="300" y="687" width="172.5" height="26" fill="#c8102e"/>
+<rect x="472.5" y="687" width="367.5" height="26" fill="#f2a3ae"/>
+<rect x="840" y="687" width="240" height="26" fill="#bdbdbd"/>
+<text x="1096" y="707" font-size="18" fill="#111111" text-anchor="start" font-weight="600">69%</text>
+<text x="280" y="751" font-size="20" fill="#111111" text-anchor="end" font-weight="600">Laravel</text><text x="24" y="751" font-size="16" fill="#666666" text-anchor="start" font-weight="400">39件</text>
+<rect x="300" y="731" width="120" height="26" fill="#c8102e"/>
+<rect x="420" y="731" width="399.99999999999994" height="26" fill="#f2a3ae"/>
+<rect x="820" y="731" width="260" height="26" fill="#bdbdbd"/>
+<text x="1096" y="751" font-size="18" fill="#111111" text-anchor="start" font-weight="600">67%</text>
+<text x="280" y="795" font-size="20" fill="#111111" text-anchor="end" font-weight="600">SQL</text><text x="24" y="795" font-size="16" fill="#666666" text-anchor="start" font-weight="400">50件</text>
+<rect x="300" y="775" width="109.20000000000002" height="26" fill="#c8102e"/>
+<rect x="409.20000000000005" y="775" width="405.6" height="26" fill="#f2a3ae"/>
+<rect x="814.8000000000001" y="775" width="265.20000000000005" height="26" fill="#bdbdbd"/>
+<text x="1096" y="795" font-size="18" fill="#111111" text-anchor="start" font-weight="600">66%</text>
+<line x1="300" y1="140" x2="300" y2="810" stroke="#d9d9d9" stroke-width="1"/><text x="300" y="838" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">0%</text><line x1="495" y1="140" x2="495" y2="810" stroke="#d9d9d9" stroke-width="1"/><text x="495" y="838" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">25%</text><line x1="690" y1="140" x2="690" y2="810" stroke="#d9d9d9" stroke-width="1"/><text x="690" y="838" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">50%</text><line x1="885" y1="140" x2="885" y2="810" stroke="#d9d9d9" stroke-width="1"/><text x="885" y="838" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">75%</text><line x1="1080" y1="140" x2="1080" y2="810" stroke="#d9d9d9" stroke-width="1"/><text x="1080" y="838" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">100%</text>
+<line x1="24" y1="870" x2="1176" y2="870" stroke="#d9d9d9" stroke-width="1"/>
+<text x="24" y="900" font-size="16" fill="#666666" text-anchor="start" font-weight="400">出典: FreelanceDB 掲載中の案件（2026-12-16時点・882件）</text>
+</svg>
