@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1230" viewBox="0 0 760 1230" font-family='"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif'>
+<rect width="760" height="1230" fill="#ffffff"/>
+<line x1="24" y1="20" x2="736" y2="20" stroke="#111111" stroke-width="4"/>
+<text x="24" y="70" font-size="44" fill="#111111" text-anchor="start" font-weight="700">よく一緒に求められる組み合わせ </text>
+<text x="24" y="124" font-size="44" fill="#111111" text-anchor="start" font-weight="700">単価の上限（月額）</text>
+<text x="24" y="168" font-size="25" fill="#666666" text-anchor="start" font-weight="400">件数の多い15組 / 点=中央値 / 線=真ん中の半分</text>
+<line x1="398.2000000000001" y1="210" x2="398.2000000000001" y2="1120" stroke="#d9d9d9" stroke-width="1"/><text x="398.2000000000001" y="1148" font-size="22" fill="#666666" text-anchor="middle" font-weight="400">50万</text><line x1="422.84444444444455" y1="210" x2="422.84444444444455" y2="1120" stroke="#d9d9d9" stroke-width="1"/><line x1="447.48888888888894" y1="210" x2="447.48888888888894" y2="1120" stroke="#d9d9d9" stroke-width="1"/><text x="447.48888888888894" y="1148" font-size="22" fill="#666666" text-anchor="middle" font-weight="400">70万</text><line x1="472.1333333333334" y1="210" x2="472.1333333333334" y2="1120" stroke="#d9d9d9" stroke-width="1"/><line x1="496.7777777777778" y1="210" x2="496.7777777777778" y2="1120" stroke="#d9d9d9" stroke-width="1"/><text x="496.7777777777778" y="1148" font-size="22" fill="#666666" text-anchor="middle" font-weight="400">90万</text><line x1="521.4222222222222" y1="210" x2="521.4222222222222" y2="1120" stroke="#d9d9d9" stroke-width="1"/><line x1="546.0666666666667" y1="210" x2="546.0666666666667" y2="1120" stroke="#d9d9d9" stroke-width="1"/><text x="546.0666666666667" y="1148" font-size="22" fill="#666666" text-anchor="middle" font-weight="400">110万</text><line x1="570.7111111111111" y1="210" x2="570.7111111111111" y2="1120" stroke="#d9d9d9" stroke-width="1"/><line x1="595.3555555555556" y1="210" x2="595.3555555555556" y2="1120" stroke="#d9d9d9" stroke-width="1"/><text x="595.3555555555556" y="1148" font-size="22" fill="#666666" text-anchor="middle" font-weight="400">130万</text><line x1="620" y1="210" x2="620" y2="1120" stroke="#d9d9d9" stroke-width="1"/>
+<text x="378.2000000000001" y="257" font-size="28" fill="#111111" text-anchor="end" font-weight="600">React + TypeScript</text>
+<line x1="459.8111111111112" y1="250" x2="521.4222222222222" y2="250" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="484.45555555555563" cy="250" r="9" fill="#c8102e"/>
+<text x="636" y="257" font-size="25" fill="#111111" text-anchor="start" font-weight="600">85万円</text>
+<text x="378.2000000000001" y="317" font-size="28" fill="#111111" text-anchor="end" font-weight="600">Ruby + Ruby on Rails</text>
+<line x1="459.8111111111112" y1="310" x2="521.4222222222222" y2="310" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="496.7777777777778" cy="310" r="9" fill="#c8102e"/>
+<text x="636" y="317" font-size="25" fill="#111111" text-anchor="start" font-weight="600">90万円</text>
+<text x="378.2000000000001" y="377" font-size="28" fill="#111111" text-anchor="end" font-weight="600">Laravel + PHP</text>
+<line x1="422.84444444444455" y1="370" x2="472.1333333333334" y2="370" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="465.9722222222223" cy="370" r="9" fill="#c8102e"/>
+<text x="636" y="377" font-size="25" fill="#111111" text-anchor="start" font-weight="600">77.5万円</text>
+<text x="378.2000000000001" y="437" font-size="28" fill="#111111" text-anchor="end" font-weight="600">JavaScript + TypeScript</text>
+<line x1="447.48888888888894" y1="430" x2="558.3888888888889" y2="430" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="472.1333333333334" cy="430" r="9" fill="#c8102e"/>
+<text x="636" y="437" font-size="25" fill="#111111" text-anchor="start" font-weight="600">80万円</text>
+<text x="378.2000000000001" y="497" font-size="28" fill="#111111" text-anchor="end" font-weight="600">CSS + HTML</text>
+<line x1="410.5222222222223" y1="490" x2="472.1333333333334" y2="490" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="447.48888888888894" cy="490" r="9" fill="#c8102e"/>
+<text x="636" y="497" font-size="25" fill="#111111" text-anchor="start" font-weight="600">70万円</text>
+<text x="378.2000000000001" y="557" font-size="28" fill="#111111" text-anchor="end" font-weight="600">JavaScript + React</text>
+<line x1="447.48888888888894" y1="550" x2="496.7777777777778" y2="550" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="472.1333333333334" cy="550" r="9" fill="#c8102e"/>
+<text x="636" y="557" font-size="25" fill="#111111" text-anchor="start" font-weight="600">80万円</text>
+<text x="378.2000000000001" y="617" font-size="28" fill="#111111" text-anchor="end" font-weight="600">HTML + JavaScript</text>
+<line x1="410.5222222222223" y1="610" x2="472.1333333333334" y2="610" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="429.00555555555565" cy="610" r="9" fill="#c8102e"/>
+<text x="636" y="617" font-size="25" fill="#111111" text-anchor="start" font-weight="600">62.5万円</text>
+<text x="378.2000000000001" y="677" font-size="28" fill="#111111" text-anchor="end" font-weight="600">CSS + JavaScript</text>
+<line x1="422.84444444444455" y1="670" x2="472.1333333333334" y2="670" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="447.48888888888894" cy="670" r="9" fill="#c8102e"/>
+<text x="636" y="677" font-size="25" fill="#111111" text-anchor="start" font-weight="600">70万円</text>
+<text x="378.2000000000001" y="737" font-size="28" fill="#111111" text-anchor="end" font-weight="600">Java + JavaScript</text>
+<line x1="435.16666666666674" y1="730" x2="472.1333333333334" y2="730" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="459.8111111111112" cy="730" r="9" fill="#c8102e"/>
+<text x="636" y="737" font-size="25" fill="#111111" text-anchor="start" font-weight="600">75万円</text>
+<text x="378.2000000000001" y="797" font-size="28" fill="#111111" text-anchor="end" font-weight="600">Java + Spring</text>
+<line x1="435.16666666666674" y1="790" x2="484.45555555555563" y2="790" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="447.48888888888894" cy="790" r="9" fill="#c8102e"/>
+<text x="636" y="797" font-size="25" fill="#111111" text-anchor="start" font-weight="600">70万円</text>
+<text x="378.2000000000001" y="857" font-size="28" fill="#111111" text-anchor="end" font-weight="600">AWS + Python</text>
+<line x1="472.1333333333334" y1="850" x2="496.7777777777778" y2="850" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="478.2944444444445" cy="850" r="9" fill="#c8102e"/>
+<text x="636" y="857" font-size="25" fill="#111111" text-anchor="start" font-weight="600">82.5万円</text>
+<text x="378.2000000000001" y="917" font-size="28" fill="#111111" text-anchor="end" font-weight="600">JavaScript + PHP</text>
+<line x1="435.16666666666674" y1="910" x2="521.4222222222222" y2="910" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="484.45555555555563" cy="910" r="9" fill="#c8102e"/>
+<text x="636" y="917" font-size="25" fill="#111111" text-anchor="start" font-weight="600">85万円</text>
+<text x="378.2000000000001" y="977" font-size="28" fill="#111111" text-anchor="end" font-weight="600">PM + 上流SE</text>
+<line x1="533.7444444444445" y1="970" x2="620" y2="970" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="570.7111111111111" cy="970" r="9" fill="#c8102e"/>
+<text x="636" y="977" font-size="25" fill="#111111" text-anchor="start" font-weight="600">120万円</text>
+<text x="378.2000000000001" y="1037" font-size="28" fill="#111111" text-anchor="end" font-weight="600">AWS + GCP</text>
+<line x1="447.48888888888894" y1="1030" x2="496.7777777777778" y2="1030" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="472.1333333333334" cy="1030" r="9" fill="#c8102e"/>
+<text x="636" y="1037" font-size="25" fill="#111111" text-anchor="start" font-weight="600">80万円</text>
+<text x="378.2000000000001" y="1097" font-size="28" fill="#111111" text-anchor="end" font-weight="600">JavaScript + Vue</text>
+<line x1="447.48888888888894" y1="1090" x2="521.4222222222222" y2="1090" stroke="#bdbdbd" stroke-width="10" stroke-linecap="butt"/>
+<circle cx="472.1333333333334" cy="1090" r="9" fill="#c8102e"/>
+<text x="636" y="1097" font-size="25" fill="#111111" text-anchor="start" font-weight="600">80万円</text>
+<line x1="24" y1="1180" x2="736" y2="1180" stroke="#d9d9d9" stroke-width="1"/>
+<text x="24" y="1210" font-size="22" fill="#666666" text-anchor="start" font-weight="400">出典: FreelanceDB 掲載中の案件（2026-12-17時点・884件）</text>
+</svg>
