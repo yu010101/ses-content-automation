@@ -7,7 +7,7 @@
     "remote-share": "2026-12-16",
     "skill-pairs": "2026-12-17",
     "rate-bands": "2026-12-18",
-    "skill-count": "2026-11-29",
+    "skill-count": "2026-12-20",
     "skill-tier": "2026-12-13"
   },
   "runs": [
@@ -522,7 +522,18 @@
         "https://qiita.com/sescore/items/7568d19b2e64c64ebc8d",
         "https://zenn.dev/ailmarketing/articles/20261217-100843"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "cut": "skill-count",
+      "title": "求められる技術が多い案件ほど単価の上限は高いのか。スキルの数で890件を分けた",
+      "dryRun": false,
+      "urls": [
+        "https://note.com/sescore/n/n093984a25ed1",
+        "https://qiita.com/sescore/items/b5338edf7680076f8e58",
+        "https://zenn.dev/ailmarketing/articles/20261219-890"
+      ]
     }
   ],
-  "zennNudgedAt": "2026-12-19T18:00:09.395Z"
+  "zennNudgedAt": "2026-12-20T18:30:05.940Z"
 }

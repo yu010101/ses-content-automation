@@ -3704,6 +3704,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261217-100843"
         }
       ]
+    },
+    {
+      "title": "求められる技術が多い案件ほど単価の上限は高いのか。スキルの数で890件を分けた",
+      "date": "2026-12-19T23:01:35.893Z",
+      "articleId": "b5338edf7680076f8e58",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/n093984a25ed1"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/b5338edf7680076f8e58"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20261219-890"
+        }
+      ]
     }
   ]
 }
