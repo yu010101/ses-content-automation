@@ -1,6 +1,6 @@
 {
   "lastUsed": {
-    "skill-rates": "2026-11-30",
+    "skill-rates": "2026-12-21",
     "remote-gap": "2026-12-01",
     "station": "2026-12-14",
     "role": "2026-12-15",
@@ -533,7 +533,18 @@
         "https://qiita.com/sescore/items/b5338edf7680076f8e58",
         "https://zenn.dev/ailmarketing/articles/20261219-890"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "cut": "skill-rates",
+      "title": "フリーランス案件886件の単価の上限を、スキル別に集計した（2026年12月21日時点）",
+      "dryRun": false,
+      "urls": [
+        "https://note.com/sescore/n/n9d064a8fc794",
+        "https://qiita.com/sescore/items/22a5d160658371ff405b",
+        "https://zenn.dev/ailmarketing/articles/20261220-88620261221"
+      ]
     }
   ],
-  "zennNudgedAt": "2026-12-20T18:30:05.940Z"
+  "zennNudgedAt": "2026-12-21T18:00:07.161Z"
 }

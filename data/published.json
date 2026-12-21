@@ -3726,6 +3726,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261219-890"
         }
       ]
+    },
+    {
+      "title": "フリーランス案件886件の単価の上限を、スキル別に集計した（2026年12月21日時点）",
+      "date": "2026-12-20T23:02:26.950Z",
+      "articleId": "22a5d160658371ff405b",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/n9d064a8fc794"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/22a5d160658371ff405b"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20261220-88620261221"
+        }
+      ]
     }
   ]
 }
