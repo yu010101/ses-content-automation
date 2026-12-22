@@ -1,7 +1,7 @@
 {
   "lastUsed": {
     "skill-rates": "2026-12-21",
-    "remote-gap": "2026-12-01",
+    "remote-gap": "2026-12-22",
     "station": "2026-12-14",
     "role": "2026-12-15",
     "remote-share": "2026-12-16",
@@ -544,7 +544,18 @@
         "https://qiita.com/sescore/items/22a5d160658371ff405b",
         "https://zenn.dev/ailmarketing/articles/20261220-88620261221"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "cut": "remote-gap",
+      "title": "リモート可と出社で、単価の上限は違うのか。スキル別に890件を比べた",
+      "dryRun": false,
+      "urls": [
+        "https://note.com/sescore/n/n33371cc78549",
+        "https://qiita.com/sescore/items/186b08f746d7ed5ce455",
+        "https://zenn.dev/ailmarketing/articles/20261221-890"
+      ]
     }
   ],
-  "zennNudgedAt": "2026-12-21T18:00:07.161Z"
+  "zennNudgedAt": "2026-12-22T18:00:09.105Z"
 }

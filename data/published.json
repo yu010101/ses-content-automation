@@ -3748,6 +3748,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261220-88620261221"
         }
       ]
+    },
+    {
+      "title": "リモート可と出社で、単価の上限は違うのか。スキル別に890件を比べた",
+      "date": "2026-12-21T23:01:43.332Z",
+      "articleId": "186b08f746d7ed5ce455",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/n33371cc78549"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/186b08f746d7ed5ce455"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20261221-890"
+        }
+      ]
     }
   ]
 }
