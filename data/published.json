@@ -3792,6 +3792,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261223-tiersc89620261224"
         }
       ]
+    },
+    {
+      "title": "出社する案件はどの駅に多いか。勤務地の駅別に案件数と単価の上限を数えた（902件）",
+      "date": "2026-12-25T23:01:45.350Z",
+      "articleId": "7745e26e392e63339490",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/nbd8c2cc89f21"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/7745e26e392e63339490"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20261225-902"
+        }
+      ]
     }
   ]
 }
