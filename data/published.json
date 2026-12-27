@@ -3814,6 +3814,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261225-902"
         }
       ]
+    },
+    {
+      "title": "PM・PMO・リーダーの案件は単価の上限が高いのか。題名の役割名で902件を分けた",
+      "date": "2026-12-26T23:02:18.156Z",
+      "articleId": "31f0942c41fde630ea98",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/n6be670036f15"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/31f0942c41fde630ea98"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20261226-pmpmo902"
+        }
+      ]
     }
   ]
 }
