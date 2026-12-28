@@ -4,7 +4,7 @@
     "remote-gap": "2026-12-22",
     "station": "2026-12-26",
     "role": "2026-12-27",
-    "remote-share": "2026-12-16",
+    "remote-share": "2026-12-28",
     "skill-pairs": "2026-12-17",
     "rate-bands": "2026-12-18",
     "skill-count": "2026-12-20",
@@ -588,7 +588,18 @@
         "https://qiita.com/sescore/items/31f0942c41fde630ea98",
         "https://zenn.dev/ailmarketing/articles/20261226-pmpmo902"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "cut": "remote-share",
+      "title": "リモートで探しやすいスキルはどれか。掲載中902件の働き方をスキル別に数えた",
+      "dryRun": false,
+      "urls": [
+        "https://note.com/sescore/n/n095453c8b564",
+        "https://qiita.com/sescore/items/344c17d4651773278b28",
+        "https://zenn.dev/ailmarketing/articles/20261227-902"
+      ]
     }
   ],
-  "zennNudgedAt": "2026-12-27T18:30:08.445Z"
+  "zennNudgedAt": "2026-12-28T18:30:08.794Z"
 }
