@@ -3858,6 +3858,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261227-902"
         }
       ]
+    },
+    {
+      "title": "一緒に求められることが多いスキルの組み合わせと、その単価の上限（902件）",
+      "date": "2026-12-28T23:02:03.004Z",
+      "articleId": "33a72fe9a54ce8c90d25",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/ne13d0e237aa1"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/33a72fe9a54ce8c90d25"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20261228-902"
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T13:00:20.938Z",
+  "lastUpdated": "2026-12-29T13:00:28.825Z",
   "bestArticleTypes": [],
   "bestKeywords": [],
   "bestTitlePatterns": [],
@@ -8,13 +8,13 @@
   "hookImprovementTips": [],
   "platformInsights": {
     "qiita": [
-      "取得記事 152 件。閲覧・いいね・ストックは個別に扱う。累積値からタイトルの効果は判定しない。"
+      "取得記事 153 件。閲覧・いいね・ストックは個別に扱う。累積値からタイトルの効果は判定しない。"
     ],
     "zenn": [
       "取得記事 0 件。未取得を反応ゼロに置換しない。"
     ],
     "note": [
-      "URL記録 128 件。反応数・閲覧数は未計測。"
+      "URL記録 129 件。反応数・閲覧数は未計測。"
     ]
   },
   "recommendations": [
