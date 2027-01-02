@@ -3880,6 +3880,28 @@
           "url": "https://zenn.dev/ailmarketing/articles/20261228-902"
         }
       ]
+    },
+    {
+      "title": "月100万円以上の案件は何件あるか。単価の上限の分布を856件で見た",
+      "date": "2027-01-01T23:01:28.697Z",
+      "articleId": "e828e26229ecb516b13b",
+      "platforms": [
+        {
+          "platform": "note",
+          "success": true,
+          "url": "https://note.com/sescore/n/n713eba8d0b06"
+        },
+        {
+          "platform": "qiita",
+          "success": true,
+          "url": "https://qiita.com/sescore/items/e828e26229ecb516b13b"
+        },
+        {
+          "platform": "zenn",
+          "success": true,
+          "url": "https://zenn.dev/ailmarketing/articles/20270101-100856"
+        }
+      ]
     }
   ]
 }

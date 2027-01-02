@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="696" viewBox="0 0 760 696" font-family='"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif'>
+<rect width="760" height="696" fill="#ffffff"/>
+<line x1="24" y1="20" x2="736" y2="20" stroke="#111111" stroke-width="4"/>
+<text x="24" y="70" font-size="44" fill="#111111" text-anchor="start" font-weight="700">単価の上限の分布（月額）</text>
+<text x="24" y="114" font-size="25" fill="#666666" text-anchor="start" font-weight="400">856件</text>
+<text x="185" y="203" font-size="28" fill="#111111" text-anchor="end" font-weight="600">50万円以下</text>
+<rect x="205" y="183" width="104.65217391304347" height="26" fill="#bdbdbd"/>
+<text x="319.6521739130435" y="203" font-size="25" fill="#111111" text-anchor="start" font-weight="600">58件</text>
+<text x="185" y="263" font-size="28" fill="#111111" text-anchor="end" font-weight="600">51〜60万円</text>
+<rect x="205" y="243" width="171.41304347826087" height="26" fill="#bdbdbd"/>
+<text x="386.4130434782609" y="263" font-size="25" fill="#111111" text-anchor="start" font-weight="600">95件</text>
+<text x="185" y="323" font-size="28" fill="#111111" text-anchor="end" font-weight="600">61〜70万円</text>
+<rect x="205" y="303" width="283.28260869565213" height="26" fill="#bdbdbd"/>
+<text x="498.28260869565213" y="323" font-size="25" fill="#111111" text-anchor="start" font-weight="600">157件</text>
+<text x="185" y="383" font-size="28" fill="#111111" text-anchor="end" font-weight="600">71〜80万円</text>
+<rect x="205" y="363" width="415" height="26" fill="#c8102e"/>
+<text x="630" y="383" font-size="25" fill="#111111" text-anchor="start" font-weight="600">230件</text>
+<text x="185" y="443" font-size="28" fill="#111111" text-anchor="end" font-weight="600">81〜90万円</text>
+<rect x="205" y="423" width="214.71739130434784" height="26" fill="#bdbdbd"/>
+<text x="429.71739130434787" y="443" font-size="25" fill="#111111" text-anchor="start" font-weight="600">119件</text>
+<text x="185" y="503" font-size="28" fill="#111111" text-anchor="end" font-weight="600">91〜100万円</text>
+<rect x="205" y="483" width="167.80434782608697" height="26" fill="#bdbdbd"/>
+<text x="382.804347826087" y="503" font-size="25" fill="#111111" text-anchor="start" font-weight="600">93件</text>
+<text x="185" y="563" font-size="28" fill="#111111" text-anchor="end" font-weight="600">100万円超</text>
+<rect x="205" y="543" width="187.65217391304347" height="26" fill="#bdbdbd"/>
+<text x="402.6521739130435" y="563" font-size="25" fill="#111111" text-anchor="start" font-weight="600">104件</text>
+<line x1="24" y1="646" x2="736" y2="646" stroke="#d9d9d9" stroke-width="1"/>
+<text x="24" y="676" font-size="22" fill="#666666" text-anchor="start" font-weight="400">出典: FreelanceDB 掲載中の案件（2027-01-02時点・902件）</text>
+</svg>
